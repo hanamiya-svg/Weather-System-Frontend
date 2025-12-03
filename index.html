@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mongolia Weather + Google Login 🌤</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Identity SDK -->
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Mongolia Weather 🌤 + Google Login</h1>
+
+        <!-- Login Section -->
+        <div id="login-section">
+            <div id="g_id_onload"
+                data-client_id="709671274369-1hif63tq9ma79vjnlsbr0gr5lns0ju9u.apps.googleusercontent.com"
+                data-callback="handleCredentialResponse" data-ux_mode="popup">
+            </div>
+            <div class="g_id_signin" data-type="standard" data-shape="pill" data-theme="outline" data-text="signin_with"
+                data-size="large" data-logo_alignment="left">
+            </div>
+        </div>
+
+        <h2>Or use your account</h2>
+
+        <!-- Login Form -->
+        <form id="loginForm">
+            <div class="input-group">
+                <input type="text" id="loginUsername" placeholder="Username" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="loginPassword" placeholder="Password" required>
+            </div>
+            <button type="submit">Login</button>
+        </form>
+
+        <!-- Register Form -->
+        <form id="registerForm">
+            <div class="input-group">
+                <input type="text" id="regUsername" placeholder="Username" required>
+            </div>
+            <div class="input-group">
+                <input type="text" id="regFirstName" placeholder="First Name" required>
+            </div>
+            <div class="input-group">
+                <input type="text" id="regSurName" placeholder="Surname" required>
+            </div>
+            <div class="input-group">
+                <input type="email" id="regEmail" placeholder="Email" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="regPassword" placeholder="Password" required>
+            </div>
+            <button type="submit">Register</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

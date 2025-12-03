@@ -1,0 +1,231 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  padding: 30px 25px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 420px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.8s ease-in-out;
+  position: relative;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.input-group {
+  position: relative;
+  width: 100%;
+}
+
+.input-group input {
+  width: 80%;
+  padding: 12px 14px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.input-group input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.input-group input:focus {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.02);
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0; /* ensures dropdown matches input width perfectly */
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  max-height: 180px;
+  overflow-y: auto;
+  z-index: 999;
+  animation: slideDown 0.25s ease-in-out;
+}
+
+.dropdown div {
+  padding: 12px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.dropdown div:last-child {
+  border-bottom: none;
+}
+
+.dropdown div:hover {
+  background: #ececff;
+}
+
+.dropdown::-webkit-scrollbar {
+  width: 6px;
+}
+
+.dropdown::-webkit-scrollbar-thumb {
+  background: rgba(100, 100, 100, 0.3);
+  border-radius: 10px;
+}
+
+button {
+  padding: 12px 25px;
+  margin-top: 20px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: transform 0.2s ease, background 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  width: 100%;
+}
+
+button:hover {
+  transform: translateY(-2px) scale(1.02);
+  background: linear-gradient(135deg, #5a67d8, #6b4ab9);
+}
+
+.weather-info {
+  margin-top: 25px;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.weather-info h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.weather-info img {
+  width: 90px;
+  animation: bounce 1.5s infinite alternate;
+}
+
+.weather-info p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounce {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-8px);
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 20px 15px;
+    border-radius: 15px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .input-group input {
+    font-size: 15px;
+  }
+
+  button {
+    font-size: 15px;
+  }
+
+  .weather-info img {
+    width: 70px;
+  }
+
+  .dropdown {
+    border-radius: 12px;
+    font-size: 15px;
+  }
+
+  .dropdown div {
+    padding: 10px;
+  }
+}
+
+#g_id_onload, .g_id_signin {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 50px; /* ensures GIS iframe has room */
+  z-index: 1000;
+}
+
+.input-group input {
+  width: 90%; /* full width */
+  padding: 12px 14px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.input-group input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.input-group input:focus {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.02);
+}
